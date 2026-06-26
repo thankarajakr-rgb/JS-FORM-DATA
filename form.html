@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="title">
+            <h2>REGISTRATION FORM</h2>
+        </div>
+
+       
+       
+        <form id="userForm">
+            <div class="row">
+                <label  for="Name">Name</label>
+                
+                <input class="in" type="text" placeholder="Enter your name" id="Name" required>
+            </div>
+
+            <div class="row" >
+                <label for="Email">Email</label>
+                <input  class="in" type="email" placeholder="Enter your Email" id="Email" required>
+            </div>
+
+            <div class="row" >
+                <label for="Number">Mobile Number</label>
+                <input class="in" type="tel" placeholder="Enter mobile number" id="Number" required>
+            </div>
+
+            <div class="row">
+                <label>Gender</label>
+                <div class="gender">
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </div>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+
+
+        <br><br>
+        </div>
+
+        <div class="table">
+        <h2>Stored Data</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Mobile Number</th>
+                    <th>Gender</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+    <script src="form2.js"></script>
+</body>
+</html>
